@@ -1,0 +1,211 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Asus\\source\\repos\\lab_3.1\\Masha_Linux\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{682C16AF-E28A-4A71-8D6D-517B0224D1FF}|Masha_Linux\\AcademyIO.csproj|c:\\users\\asus\\source\\repos\\lab_3.1\\masha_linux\\masha_linux\\logic\\services.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{682C16AF-E28A-4A71-8D6D-517B0224D1FF}|Masha_Linux\\AcademyIO.csproj|solutionrelative:masha_linux\\logic\\services.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C396C8D4-E5EF-49D5-978A-06877911C538}|MyLib\\AcademyCore.csproj|c:\\users\\asus\\source\\repos\\lab_3.1\\masha_linux\\mylib\\abstractions\\idancer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C396C8D4-E5EF-49D5-978A-06877911C538}|MyLib\\AcademyCore.csproj|solutionrelative:mylib\\abstractions\\idancer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{682C16AF-E28A-4A71-8D6D-517B0224D1FF}|Masha_Linux\\AcademyIO.csproj|c:\\users\\asus\\source\\repos\\lab_3.1\\masha_linux\\masha_linux\\consolemenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{682C16AF-E28A-4A71-8D6D-517B0224D1FF}|Masha_Linux\\AcademyIO.csproj|solutionrelative:masha_linux\\consolemenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{682C16AF-E28A-4A71-8D6D-517B0224D1FF}|Masha_Linux\\AcademyIO.csproj|c:\\users\\asus\\source\\repos\\lab_3.1\\masha_linux\\masha_linux\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{682C16AF-E28A-4A71-8D6D-517B0224D1FF}|Masha_Linux\\AcademyIO.csproj|solutionrelative:masha_linux\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{682C16AF-E28A-4A71-8D6D-517B0224D1FF}|Masha_Linux\\AcademyIO.csproj|c:\\users\\asus\\source\\repos\\lab_3.1\\masha_linux\\masha_linux\\logic\\parser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{682C16AF-E28A-4A71-8D6D-517B0224D1FF}|Masha_Linux\\AcademyIO.csproj|solutionrelative:masha_linux\\logic\\parser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{682C16AF-E28A-4A71-8D6D-517B0224D1FF}|Masha_Linux\\AcademyIO.csproj|c:\\users\\asus\\source\\repos\\lab_3.1\\masha_linux\\masha_linux\\logic\\fileservice\\ifileservise.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{682C16AF-E28A-4A71-8D6D-517B0224D1FF}|Masha_Linux\\AcademyIO.csproj|solutionrelative:masha_linux\\logic\\fileservice\\ifileservise.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{682C16AF-E28A-4A71-8D6D-517B0224D1FF}|Masha_Linux\\AcademyIO.csproj|c:\\users\\asus\\source\\repos\\lab_3.1\\masha_linux\\masha_linux\\logic\\fileservice\\fileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{682C16AF-E28A-4A71-8D6D-517B0224D1FF}|Masha_Linux\\AcademyIO.csproj|solutionrelative:masha_linux\\logic\\fileservice\\fileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C396C8D4-E5EF-49D5-978A-06877911C538}|MyLib\\AcademyCore.csproj|c:\\users\\asus\\source\\repos\\lab_3.1\\masha_linux\\mylib\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C396C8D4-E5EF-49D5-978A-06877911C538}|MyLib\\AcademyCore.csproj|solutionrelative:mylib\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C396C8D4-E5EF-49D5-978A-06877911C538}|MyLib\\AcademyCore.csproj|c:\\users\\asus\\source\\repos\\lab_3.1\\masha_linux\\mylib\\domain\\pasport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C396C8D4-E5EF-49D5-978A-06877911C538}|MyLib\\AcademyCore.csproj|solutionrelative:mylib\\domain\\pasport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C396C8D4-E5EF-49D5-978A-06877911C538}|MyLib\\AcademyCore.csproj|c:\\users\\asus\\source\\repos\\lab_3.1\\masha_linux\\mylib\\abstractions\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C396C8D4-E5EF-49D5-978A-06877911C538}|MyLib\\AcademyCore.csproj|solutionrelative:mylib\\abstractions\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C396C8D4-E5EF-49D5-978A-06877911C538}|MyLib\\AcademyCore.csproj|c:\\users\\asus\\source\\repos\\lab_3.1\\masha_linux\\mylib\\entities\\workers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C396C8D4-E5EF-49D5-978A-06877911C538}|MyLib\\AcademyCore.csproj|solutionrelative:mylib\\entities\\workers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Services.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\lab_3.1\\Masha_Linux\\Masha_Linux\\Logic\\Services.cs",
+              "RelativeDocumentMoniker": "Masha_Linux\\Logic\\Services.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\lab_3.1\\Masha_Linux\\Masha_Linux\\Logic\\Services.cs",
+              "RelativeToolTip": "Masha_Linux\\Logic\\Services.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAQwDgAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T16:49:37.847Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ConsoleMenu.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\lab_3.1\\Masha_Linux\\Masha_Linux\\ConsoleMenu.cs",
+              "RelativeDocumentMoniker": "Masha_Linux\\ConsoleMenu.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\lab_3.1\\Masha_Linux\\Masha_Linux\\ConsoleMenu.cs",
+              "RelativeToolTip": "Masha_Linux\\ConsoleMenu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T16:51:26.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IDancer.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\lab_3.1\\Masha_Linux\\MyLib\\Abstractions\\IDancer.cs",
+              "RelativeDocumentMoniker": "MyLib\\Abstractions\\IDancer.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\lab_3.1\\Masha_Linux\\MyLib\\Abstractions\\IDancer.cs",
+              "RelativeToolTip": "MyLib\\Abstractions\\IDancer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T16:36:21.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\lab_3.1\\Masha_Linux\\MyLib\\Abstractions\\Person.cs",
+              "RelativeDocumentMoniker": "MyLib\\Abstractions\\Person.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\lab_3.1\\Masha_Linux\\MyLib\\Abstractions\\Person.cs",
+              "RelativeToolTip": "MyLib\\Abstractions\\Person.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T16:35:37.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Pasport.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\lab_3.1\\Masha_Linux\\MyLib\\Domain\\Pasport.cs",
+              "RelativeDocumentMoniker": "MyLib\\Domain\\Pasport.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\lab_3.1\\Masha_Linux\\MyLib\\Domain\\Pasport.cs",
+              "RelativeToolTip": "MyLib\\Domain\\Pasport.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T16:37:17.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\lab_3.1\\Masha_Linux\\MyLib\\Entities\\Student.cs",
+              "RelativeDocumentMoniker": "MyLib\\Entities\\Student.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\lab_3.1\\Masha_Linux\\MyLib\\Entities\\Student.cs",
+              "RelativeToolTip": "MyLib\\Entities\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T16:37:47.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Workers.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\lab_3.1\\Masha_Linux\\MyLib\\Entities\\Workers.cs",
+              "RelativeDocumentMoniker": "MyLib\\Entities\\Workers.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\lab_3.1\\Masha_Linux\\MyLib\\Entities\\Workers.cs",
+              "RelativeToolTip": "MyLib\\Entities\\Workers.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAA5wDIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T16:38:35.411Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FileService.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\lab_3.1\\Masha_Linux\\Masha_Linux\\Logic\\FileService\\FileService.cs",
+              "RelativeDocumentMoniker": "Masha_Linux\\Logic\\FileService\\FileService.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\lab_3.1\\Masha_Linux\\Masha_Linux\\Logic\\FileService\\FileService.cs",
+              "RelativeToolTip": "Masha_Linux\\Logic\\FileService\\FileService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T16:41:00.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IFileServise.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\lab_3.1\\Masha_Linux\\Masha_Linux\\Logic\\FileService\\IFileServise.cs",
+              "RelativeDocumentMoniker": "Masha_Linux\\Logic\\FileService\\IFileServise.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\lab_3.1\\Masha_Linux\\Masha_Linux\\Logic\\FileService\\IFileServise.cs",
+              "RelativeToolTip": "Masha_Linux\\Logic\\FileService\\IFileServise.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T16:17:35.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Parser.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\lab_3.1\\Masha_Linux\\Masha_Linux\\Logic\\Parser.cs",
+              "RelativeDocumentMoniker": "Masha_Linux\\Logic\\Parser.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\lab_3.1\\Masha_Linux\\Masha_Linux\\Logic\\Parser.cs",
+              "RelativeToolTip": "Masha_Linux\\Logic\\Parser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T16:47:35.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\lab_3.1\\Masha_Linux\\Masha_Linux\\Program.cs",
+              "RelativeDocumentMoniker": "Masha_Linux\\Program.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\lab_3.1\\Masha_Linux\\Masha_Linux\\Program.cs",
+              "RelativeToolTip": "Masha_Linux\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T16:51:54.555Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

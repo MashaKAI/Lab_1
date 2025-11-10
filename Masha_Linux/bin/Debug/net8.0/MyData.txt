@@ -1,0 +1,9 @@
+Student MashaBezyshko
+{
+"firstname": "Masha",
+"lastname": "Bezyshko",
+"course": "1",
+"studentId": "AS123123",
+"arrivalCity": "American",
+"passport": "asdfghjkl"
+};
